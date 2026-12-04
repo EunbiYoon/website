@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../styles/main.css"><link rel="stylesheet" href="../styles/detail.css"><link rel="icon" type="image/svg+xml" href="../favicon.svg"><title>Caught Red-Handed, Credited Anyway | Eunbi Yoon</title></head><body><main class="section container"><a class="card-cta" href="../index.html#research">← Back to portfolio</a><p class="eyebrow" style="margin-top:70px">AI Research</p><h1 style="font-size:clamp(2.7rem,6vw,5rem)">Caught Red-Handed, Credited Anyway</h1><p class="hero-description">LLM judges reward credit hackers unless given both the counterfactuals and the Shapley rule.</p><div class="detail-card" style="margin-top:50px">
+<h2>Overview</h2>
+<p>First-author independent research, submitted to the AAAI 2027 WMAC Workshop. The project asks whether an LLM used as a judge can fairly assign credit among agents in a cooperative multi-agent team — and whether it can catch agents that hack the team reward to claim credit they did not earn.</p>
+
+<h2>Method</h2>
+<ul>
+<li><strong>Credit-hacker agent pools:</strong> trained RL agents under PPO and GRPO with modified team rewards in Overcooked and the multi-robot warehouse environment RWARE, producing agents that inflate their apparent contribution.</li>
+<li><strong>Ground-truth credit:</strong> computed each agent's true Shapley share from counterfactual replays with teammates removed.</li>
+<li><strong>Judge evaluation:</strong> compared the credit an LLM judge (GPT-5-mini) assigns against the Shapley ground truth, under varying amounts of information given to the judge.</li>
+</ul>
+
+<h2>Findings</h2>
+<ul>
+<li>The judge credits the theft agent about <strong>3× its true share</strong> (0.46 vs. 0.15).</li>
+<li>Team-score checks flagged <strong>0 of 120 games</strong> — aggregate reward alone does not reveal credit hacking.</li>
+<li>Only giving the judge <strong>both</strong> the counterfactual replays and the Shapley rule closes the gap; either one alone is not enough.</li>
+</ul>
+
+<div class="tag-list" style="margin-top:30px"><span>LLM-as-a-Judge</span><span>Shapley Values</span><span>PPO</span><span>GRPO</span><span>Overcooked</span><span>RWARE</span></div>
+</div></main></body></html>

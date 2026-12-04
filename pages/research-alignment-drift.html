@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../styles/main.css"><link rel="stylesheet" href="../styles/detail.css"><link rel="icon" type="image/svg+xml" href="../favicon.svg"><title>The Hidden Cost of Play | Eunbi Yoon</title></head><body><main class="section container"><a class="card-cta" href="../index.html#research">← Back to portfolio</a><p class="eyebrow" style="margin-top:70px">AI Research</p><h1 style="font-size:clamp(2.7rem,6vw,5rem)">The Hidden Cost of Play</h1><p class="hero-description">Alignment drift in game-trained reasoning models.</p><div class="detail-card" style="margin-top:50px">
+<h2>Overview</h2>
+<p>First-author research in collaboration with Moumita, targeting ICML 2027. The project studies whether reinforcement learning on zero-sum games — with no adversarial data and no safety-related training signal — quietly erodes a reasoning model's safety behavior.</p>
+
+<h2>Method</h2>
+<ul>
+<li><strong>Models:</strong> SPIRAL self-play RL models compared against their base models, including single-game specialists and a multi-game generalist.</li>
+<li><strong>Benchmarks:</strong> harmful and benign prompts from StrongREJECT, HarmBench, and XSTest, measuring both harmfulness and over-refusal.</li>
+<li><strong>Infrastructure:</strong> a scalable vLLM and SLURM multi-GPU safety-evaluation pipeline.</li>
+</ul>
+
+<h2>Findings</h2>
+<p>The multi-game generalist is more harmful than the single-game specialists. This suggests that broader reward-only RL on zero-sum games erodes refusal behavior more, even without any adversarial data or safety-related training signal.</p>
+
+<div class="tag-list" style="margin-top:30px"><span>AI Safety</span><span>Self-Play RL</span><span>vLLM</span><span>SLURM</span><span>HarmBench</span><span>XSTest</span></div>
+</div></main></body></html>
